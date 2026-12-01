@@ -3,7 +3,9 @@ name: test
 on:
   push:
     branches: [main]
+    paths-ignore: [README.md]
   pull_request:
+    paths-ignore: [README.md]
   workflow_dispatch:
   # Allow the image-publish workflow to gate on this suite
   # (docker-publish.yml -> jobs.ci: uses: ./.github/workflows/test.yml).
